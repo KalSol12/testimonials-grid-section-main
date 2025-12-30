@@ -1,0 +1,83 @@
+:root {
+  --purple: hsl(263, 55%, 52%);
+  --gray: hsl(217, 19%, 35%);
+  --dark: hsl(219, 29%, 14%);
+  --bg: hsl(210, 46%, 95%);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+body {
+  background: var(--bg);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  max-width: 1200px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+.card {
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+.card h2 {
+  margin: 20px 0;
+  font-size: 18px;
+}
+.card p {
+  font-size: 13px;
+  line-height: 1.6;
+  opacity: 0.8;
+}
+.user {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.user img {
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.5);
+}
+.user h4 {
+  font-size: 14px;
+}
+.user span {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* COLORS */
+.purple {
+  background: var(--purple);
+  color: white;
+  grid-column: span 2;
+}
+.gray {
+  background: var(--gray);
+  color: white;
+}
+.white {
+  background: white;
+  color: var(--dark);
+}
+
+.dark {
+  background: var(--dark);
+  color: white;
+  grid-column: span 2;
+}
+
+/* 🔑 FULL HEIGHT WHITE CARD */
+.kira {
+   /* grid-column: 4 / 5; */
+  grid-row:  span 2;
+}
