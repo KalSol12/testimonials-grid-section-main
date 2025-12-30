@@ -19,7 +19,7 @@ body {
 }
 .container {
   max-width: 1200px;
-  padding: 40px;
+  padding: 35px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 30px;
@@ -30,28 +30,29 @@ body {
   box-shadow: 0 20px 40px rgba(0,0,0,0.15);
 }
 .card h2 {
-  margin: 20px 0;
-  font-size: 18px;
+  margin: 16px 0;
+  font-size: 16px;
 }
 .card p {
   font-size: 13px;
-  line-height: 1.6;
+  line-height: 1.2;
   opacity: 0.8;
 }
 .user {
   display: flex;
-  gap: 15px;
+  gap: 13px;
   align-items: center;
 }
 .user img {
   border-radius: 50%;
   border: 2px solid rgba(255,255,255,0.5);
+  width: 40px;
 }
 .user h4 {
-  font-size: 14px;
+  font-size: 13px;
 }
 .user span {
-  font-size: 12px;
+  font-size: 11px;
   opacity: 0.7;
 }
 
@@ -80,4 +81,22 @@ body {
 .kira {
    grid-column: 4;
   grid-row:  1/ span 2;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 375px) {
+  .container {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 20px;
+  }
+  .card {
+    padding: 20px;
+  }
+  .purple, .dark, .kira {
+    grid-column: span 1;
+  }
+  .kira {
+    grid-row: auto;
+  }
 }
